@@ -1,0 +1,19 @@
+{
+  "name": "react-agentic-rules",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Agent-readable engineering rules for React projects.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "agents:rules:sync": "node scripts/sync-agent-rules.mjs --write",
+    "agents:rules:check": "node scripts/sync-agent-rules.mjs --check",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "validate": "npm run agents:rules:check && npm run format:check"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.3"
+  },
+  "packageManager": "npm@11.6.4"
+}
