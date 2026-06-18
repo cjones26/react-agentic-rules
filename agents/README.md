@@ -41,6 +41,7 @@ Rules are stored in [rules/](rules/) using the project rule format: YAML frontma
 - [State Stores Only Essential Values](rules/quality-react-state-stores-essential-values.md)
 - [TypeScript Avoids Unsafe Casts](rules/quality-typescript-no-unsafe-casts.md)
 - [TypeScript Names Reveal Meaning](rules/quality-typescript-naming-and-access.md)
+- [Verify Before Claiming](rules/quality-verify-before-claiming.md)
 
 ### Testing
 

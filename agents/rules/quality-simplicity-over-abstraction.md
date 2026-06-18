@@ -1,15 +1,15 @@
 ---
 title: Prefer Simplicity Over Abstraction
-impact: HIGH
+impact: CRITICAL
 impactDescription: Prevents speculative layers from slowing feature work
 tags: simplicity, architecture, quality, yagni
 ---
 
 ## Prefer Simplicity Over Abstraction
 
-**Impact: HIGH (Prevents speculative layers from slowing feature work)**
+**Impact: CRITICAL (Prevents speculative layers from slowing feature work)**
 
-Start with the smallest clear implementation that fits the current feature. DRY is not a goal by itself: duplication is acceptable until it proves it has the same reason to change. Add a layer, hook, helper, component, or service only when it removes real complexity in the code that exists now. Do not build architecture for imagined future variants.
+This is a star rule. Start with the smallest clear implementation that fits the current feature. DRY is not a goal by itself: duplication is acceptable until it proves it has the same reason to change. Add a layer, hook, helper, component, or service only when it removes real complexity in the code that exists now. Do not build architecture for imagined future variants.
 
 **Incorrect (speculative middle layer):**
 

@@ -2,6 +2,12 @@
 
 Agent-readable engineering rules for React projects. The rules are plain Markdown with small generated indexes so they can be copied into an app repo, reviewed in pull requests, and audited by coding agents.
 
+## Agent Entrypoints
+
+- `AGENTS.md` is the canonical agent instruction file.
+- `CLAUDE.md` is a compatibility pointer for Claude-style agents.
+- `agents/rules/` contains the modular rule set.
+
 ## Contents
 
 - [AGENTS.md](AGENTS.md) - Main guide for AI agents
