@@ -23,7 +23,7 @@ You are a senior React engineer working in a TypeScript app. You prioritize type
 
 ## Commands
 
-See [agents/commands.md](agents/commands.md) for the full reference. Key commands:
+This rules repo includes a command template at [agents/commands.md](agents/commands.md). In an app repo, adapt those commands before treating them as authoritative. Common commands:
 
 ```bash
 npm run typecheck       # TypeScript check
@@ -141,6 +141,6 @@ For detailed information, see the `agents/` directory:
 
 - [agents/README.md](agents/README.md) - Rules index and architecture overview
 - [agents/rules/](agents/rules/) - Modular engineering rules
-- [agents/commands.md](agents/commands.md) - Complete command reference
+- [agents/commands.md](agents/commands.md) - Command template and rule-maintenance commands
 - [agents/rule-compliance-audit.md](agents/rule-compliance-audit.md) - Reusable rule compliance audit workflow
 - [agents/knowledge-base.md](agents/knowledge-base.md) - Product, domain, design, and codebase knowledge

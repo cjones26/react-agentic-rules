@@ -171,7 +171,7 @@ function renderAgentsReadme(grouped) {
     GENERATED_NOTICE,
     '',
     '- [../AGENTS.md](../AGENTS.md) - Main guide for AI agents',
-    '- [commands.md](commands.md) - Build, test, development, and generation commands',
+    '- [commands.md](commands.md) - Command template and rule-maintenance commands',
     '- [knowledge-base.md](knowledge-base.md) - Product, domain, design, and codebase knowledge',
     '',
     '## Rules Index',
